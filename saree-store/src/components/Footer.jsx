@@ -5,37 +5,40 @@ function Footer() {
     <footer className="bg-[#332525] text-white">
 
       {/* Footer Main */}
-      <div className="max-w-7xl mx-auto px-6 lg:px-8 py-16">
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12">
+      <div className="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 py-10 sm:py-12 lg:py-16">
+
+        <div className="grid grid-cols-3 lg:grid-cols-4 gap-x-5 gap-y-8 sm:gap-x-8 lg:gap-12">
 
           {/* Brand */}
-          <div>
+
+          <div className="col-span-3 lg:col-span-1">
 
             <Link
               to="/"
-              className="font-serif text-3xl tracking-[0.2em]"
+              className="font-serif text-2xl sm:text-3xl tracking-[0.2em]"
             >
               SAARÉE
             </Link>
 
-            <p className="mt-5 text-gray-300 leading-relaxed max-w-sm">
+            <p className="mt-3 sm:mt-5 text-sm sm:text-base text-gray-300 leading-relaxed max-w-sm">
               Timeless elegance, woven into every thread.
               Discover sarees crafted for moments that matter.
             </p>
 
             {/* Social */}
-            <div className="flex gap-4 mt-6">
 
-              <span className="text-sm text-gray-300 hover:text-white cursor-pointer transition">
+            <div className="flex flex-wrap gap-4 mt-4 sm:mt-6">
+
+              <span className="text-xs sm:text-sm text-gray-300 hover:text-white cursor-pointer transition">
                 Instagram
               </span>
 
-              <span className="text-sm text-gray-300 hover:text-white cursor-pointer transition">
+              <span className="text-xs sm:text-sm text-gray-300 hover:text-white cursor-pointer transition">
                 Facebook
               </span>
 
-              <span className="text-sm text-gray-300 hover:text-white cursor-pointer transition">
+              <span className="text-xs sm:text-sm text-gray-300 hover:text-white cursor-pointer transition">
                 Pinterest
               </span>
 
@@ -45,38 +48,39 @@ function Footer() {
 
 
           {/* Shop */}
+
           <div>
 
-            <h3 className="font-serif text-xl mb-6">
+            <h3 className="font-serif text-lg sm:text-xl mb-4 sm:mb-6">
               Shop
             </h3>
 
-            <div className="flex flex-col gap-4">
+            <div className="flex flex-col gap-2.5 sm:gap-4">
 
               <Link
                 to="/shop"
-                className="text-gray-300 hover:text-white transition"
+                className="text-xs sm:text-sm lg:text-base text-gray-300 hover:text-white transition"
               >
                 All Sarees
               </Link>
 
               <Link
                 to="/shop?category=Silk%20Saree"
-                className="text-gray-300 hover:text-white transition"
+                className="text-xs sm:text-sm lg:text-base text-gray-300 hover:text-white transition"
               >
                 Silk Sarees
               </Link>
 
               <Link
                 to="/shop?category=Banarasi"
-                className="text-gray-300 hover:text-white transition"
+                className="text-xs sm:text-sm lg:text-base text-gray-300 hover:text-white transition"
               >
                 Banarasi
               </Link>
 
               <Link
                 to="/shop?category=Designer"
-                className="text-gray-300 hover:text-white transition"
+                className="text-xs sm:text-sm lg:text-base text-gray-300 hover:text-white transition"
               >
                 Designer Sarees
               </Link>
@@ -87,38 +91,39 @@ function Footer() {
 
 
           {/* Help */}
+
           <div>
 
-            <h3 className="font-serif text-xl mb-6">
+            <h3 className="font-serif text-lg sm:text-xl mb-4 sm:mb-6">
               Help
             </h3>
 
-            <div className="flex flex-col gap-4">
+            <div className="flex flex-col gap-2.5 sm:gap-4">
 
               <Link
                 to="/contact"
-                className="text-gray-300 hover:text-white transition"
+                className="text-xs sm:text-sm lg:text-base text-gray-300 hover:text-white transition"
               >
                 Contact Us
               </Link>
 
               <Link
                 to="/shipping"
-                className="text-gray-300 hover:text-white transition"
+                className="text-xs sm:text-sm lg:text-base text-gray-300 hover:text-white transition"
               >
                 Shipping
               </Link>
 
               <Link
                 to="/returns"
-                className="text-gray-300 hover:text-white transition"
+                className="text-xs sm:text-sm lg:text-base text-gray-300 hover:text-white transition"
               >
                 Returns
               </Link>
 
               <Link
                 to="/faq"
-                className="text-gray-300 hover:text-white transition"
+                className="text-xs sm:text-sm lg:text-base text-gray-300 hover:text-white transition"
               >
                 FAQs
               </Link>
@@ -129,38 +134,39 @@ function Footer() {
 
 
           {/* Account */}
+
           <div>
 
-            <h3 className="font-serif text-xl mb-6">
+            <h3 className="font-serif text-lg sm:text-xl mb-4 sm:mb-6">
               Account
             </h3>
 
-            <div className="flex flex-col gap-4">
+            <div className="flex flex-col gap-2.5 sm:gap-4">
 
               <Link
                 to="/login"
-                className="text-gray-300 hover:text-white transition"
+                className="text-xs sm:text-sm lg:text-base text-gray-300 hover:text-white transition"
               >
                 Login
               </Link>
 
               <Link
                 to="/register"
-                className="text-gray-300 hover:text-white transition"
+                className="text-xs sm:text-sm lg:text-base text-gray-300 hover:text-white transition"
               >
                 Register
               </Link>
 
               <Link
                 to="/orders"
-                className="text-gray-300 hover:text-white transition"
+                className="text-xs sm:text-sm lg:text-base text-gray-300 hover:text-white transition"
               >
                 My Orders
               </Link>
 
               <Link
                 to="/wishlist"
-                className="text-gray-300 hover:text-white transition"
+                className="text-xs sm:text-sm lg:text-base text-gray-300 hover:text-white transition"
               >
                 Wishlist
               </Link>
@@ -175,17 +181,18 @@ function Footer() {
 
 
       {/* Bottom */}
+
       <div className="border-t border-white/10">
 
-        <div className="max-w-7xl mx-auto px-6 lg:px-8 py-6">
+        <div className="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 py-4 sm:py-6">
 
-          <div className="flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-gray-400">
+          <div className="flex flex-col sm:flex-row items-center justify-between gap-3 sm:gap-4 text-xs sm:text-sm text-gray-400">
 
-            <p>
-              © 2026 SAARÉE. All rights reserved.
+            <p className="text-center sm:text-left">
+              © 2026 ThreadSutra. All rights reserved.
             </p>
 
-            <div className="flex gap-6">
+            <div className="flex gap-4 sm:gap-6">
 
               <Link
                 to="/privacy"

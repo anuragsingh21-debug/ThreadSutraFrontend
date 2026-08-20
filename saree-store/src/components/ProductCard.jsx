@@ -6,33 +6,29 @@ import { useWishlist } from "../context/WishlistContext";
 function ProductCard({ product }) {
   const { addToCart } = useCart();
 
-  const {
-    addToWishlist,
-    removeFromWishlist,
-    isInWishlist,
-  } = useWishlist();
+  const { addToWishlist, removeFromWishlist, isInWishlist } = useWishlist();
 
   const wishlist = isInWishlist(product.id);
 
   return (
-    <div className="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition duration-300">
-
+    <div className="group w-full min-w-0 bg-[#faf6f1] overflow-hidden border border-[#e7ddd5] hover:shadow-lg transition-all duration-300">
       {/* IMAGE */}
 
       <Link to={`/product/${product.id}`}>
         <div className="relative overflow-hidden">
-
           <img
             src={product.image}
             alt={product.name}
             loading="lazy"
-            className="w-full h-[420px] object-cover group-hover:scale-105 transition duration-700"
+            className="w-full h-[220px] sm:h-[360px] lg:h-[430px] object-cover group-hover:scale-105 transition-transform duration-700"
           />
+
+          <div className="absolute inset-0 bg-black/0 group-hover:bg-black/5 transition duration-500"></div>
 
           {/* BADGE */}
 
           {product.badge && (
-            <span className="absolute top-4 left-4 bg-[#9b3d5c] text-white text-xs tracking-wider px-3 py-2 rounded-full">
+            <span className="absolute top-4 left-4 bg-[#9b3d5c] text-white text-[10px] tracking-[0.15em] px-3 py-2">
               {product.badge}
             </span>
           )}
@@ -50,27 +46,22 @@ function ProductCard({ product }) {
                 addToWishlist(product);
               }
             }}
-            className="absolute top-4 right-4 w-10 h-10 rounded-full bg-white shadow-md flex items-center justify-center hover:scale-110 transition"
+            className="absolute top-4 right-4 w-10 h-10 bg-white/95 flex items-center justify-center shadow-sm hover:bg-[#9b3d5c] hover:text-white transition-all duration-300"
           >
             <Heart
-              size={20}
+              size={19}
               className={
-                wishlist
-                  ? "fill-[#9b3d5c] text-[#9b3d5c]"
-                  : "text-gray-600"
+                wishlist ? "fill-[#9b3d5c] text-[#9b3d5c]" : "text-[#332525]"
               }
             />
           </button>
-
         </div>
       </Link>
 
-
       {/* PRODUCT INFO */}
 
-      <div className="p-5">
-
-        <p className="text-xs tracking-widest uppercase text-[#9b3d5c]">
+      <div className="p-5 sm:p-6">
+        <p className="text-[10px] tracking-[0.2em] uppercase text-[#9b3d5c]">
           {product.category}
         </p>
 
@@ -88,25 +79,25 @@ function ProductCard({ product }) {
           </p>
         )}
 
+        {/* DIVIDER */}
+
+        <div className="mt-4 h-px bg-[#e7ddd5]"></div>
+
         {/* PRICE + CART */}
 
-        <div className="mt-4 flex items-center justify-between gap-3">
-
-          <p className="text-lg font-semibold text-[#332525]">
+        <div className="mt-4 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+          <p className="text-base sm:text-lg font-medium text-[#332525]">
             ₹{product.price.toLocaleString("en-IN")}
           </p>
 
           <button
             onClick={() => addToCart(product)}
-            className="bg-[#9b3d5c] text-white px-4 py-2 rounded-full text-sm hover:bg-[#7b2949] transition whitespace-nowrap"
+            className="w-full sm:w-auto px-3 sm:px-4 py-2.5 border border-[#9b3d5c] text-[#9b3d5c] text-[10px] sm:text-[11px] tracking-[0.08em] sm:tracking-[0.1em] font-medium hover:bg-[#9b3d5c] hover:text-white transition-all duration-300"
           >
-            Add to Cart
+            ADD TO CART
           </button>
-
         </div>
-
       </div>
-
     </div>
   );
 }

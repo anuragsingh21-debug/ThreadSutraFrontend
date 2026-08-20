@@ -42,9 +42,9 @@ function Navbar() {
 
           <Link
             to="/"
-            className="text-2xl md:text-3xl font-serif tracking-[0.2em] text-[#7b2949]"
+            className="text-2xl md:text-3xl font-serif tracking-[0.1em] text-[#7b2949]"
           >
-            SAARÉE
+            Thread<span className="text-[#9b3d5c]">Sutra</span>
           </Link>
 
 

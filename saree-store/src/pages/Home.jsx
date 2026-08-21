@@ -30,14 +30,9 @@ function Home() {
       {/* HERO */}
 
       <section
-        className="
-    relative min-h-[calc(100vh-80px)]
-    overflow-hidden
-    bg-[#faf6f1]
-    bg-[url('https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=900&q=80')]
-    bg-center bg-cover
-    lg:bg-none
-  "
+        className="relative min-h-[calc(100vh-80px)] overflow-hidden
+ bg-[#faf6f1] bg-[url('https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=900&q=80')] bg-center bg-cover
+    lg:bg-none"
       >
         {/* Mobile background overlay */}
         <div className="absolute inset-0 bg-white/75 lg:hidden"></div>
@@ -63,17 +58,7 @@ function Home() {
 
               <Link
                 to="/shop"
-                className="
-            inline-block mt-8
-            bg-[#9b3d5c]
-            text-white
-            px-8 py-4
-            rounded-full
-            tracking-wider
-            font-medium
-            hover:bg-[#7b2949]
-            transition duration-300
-          "
+                className="inline-block mt-8 bg-[#9b3d5c] text-white px-8 py-4 rounded-full tracking-wider font-medium hover:bg-[#7b2949] transition duration-300  "
               >
                 SHOP NOW
               </Link>
@@ -88,13 +73,7 @@ function Home() {
                 <img
                   src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=900&q=80"
                   alt="Elegant Indian Saree"
-                  className="
-              relative w-full h-[620px]
-              object-cover
-              rounded-t-[250px]
-              rounded-b-[30px]
-              shadow-2xl
-            "
+                  className=" relative w-full h-[620px] object-cover rounded-t-[250px] rounded-b-[30px] shadow-2xl"
                 />
 
                 <div className="absolute bottom-8 -left-5 bg-white px-6 py-4 rounded-xl shadow-lg">

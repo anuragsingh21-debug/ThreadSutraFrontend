@@ -32,7 +32,7 @@ function Login() {
             <div className="text-white max-w-md">
 
               <p className="text-xs tracking-[0.35em] font-medium">
-                WELCOME TO SAARÉE
+                WELCOME TO ThreadSutra
               </p>
 
               <h2 className="mt-4 font-serif text-4xl xl:text-5xl leading-tight">
@@ -84,7 +84,7 @@ function Login() {
                 to="/"
                 className="font-serif text-3xl sm:text-4xl tracking-[0.15em] text-[#9b3d5c]"
               >
-                SAARÉE
+                ThreadSutra
               </Link>
 
               <p className="mt-7 text-[11px] sm:text-xs tracking-[0.3em] text-[#9b3d5c] font-medium">
@@ -92,11 +92,11 @@ function Login() {
               </p>
 
               <h1 className="mt-3 font-serif text-4xl sm:text-5xl text-[#332525]">
-                Sign In
+                Log In
               </h1>
 
               <p className="mt-4 text-sm sm:text-base text-gray-600">
-                Sign in to continue your shopping journey.
+                Log in to continue your shopping journey.
               </p>
 
             </div>
@@ -207,7 +207,7 @@ function Login() {
                 type="submit"
                 className="w-full mt-7 py-3.5 bg-[#9b3d5c] text-white text-sm tracking-[0.12em] font-medium hover:bg-[#7b2949] transition-all duration-300"
               >
-                SIGN IN
+                LOG IN
               </button>
 
             </form>

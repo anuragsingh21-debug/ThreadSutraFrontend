@@ -28,7 +28,7 @@ function Register() {
             <div className="text-white max-w-md">
 
               <p className="text-xs tracking-[0.35em] font-medium">
-                JOIN SAARÉE
+                JOIN ThreadSutra
               </p>
 
               <h2 className="mt-4 font-serif text-4xl xl:text-5xl leading-tight">
@@ -80,7 +80,7 @@ function Register() {
                 to="/"
                 className="font-serif text-3xl sm:text-4xl tracking-[0.15em] text-[#9b3d5c]"
               >
-                SAARÉE
+                ThreadSutra
               </Link>
 
               <p className="mt-6 text-[11px] sm:text-xs tracking-[0.3em] text-[#9b3d5c] font-medium">
